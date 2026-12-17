@@ -1,0 +1,373 @@
+OrderID,OrderDate,Country,City,Product,Category,Units,UnitPrice,SalesChannel,CustomerType
+ORD-1182,2025-02-24,France,Lyon,Headphones,Accessories,15,100,Online,Consumer
+ORD-1236,16/02/2025,Netherlands,Rotterdam,Monitor,Electronics,2,305,Online,Business
+ORD-1046,24/02/2025,ireland,Dublin,Desk,Furniture,4,415,Store,Consumer
+ORD-1316,2025-04-25,IT,Milan,Headphones,Accessories,13,€114,Partner,Consumer
+ORD-1209,2025-11-09,FR,Paris,Headphones,Accessories,1,194,Partner,Business
+ORD-1275,07/01/2025,FR,Lyon,Mouse,Accessories,1,22,Partner,Business
+ORD-1016,2025-08-18,Germany,Berlin,Monitor,Electronics,18,228,Online,Consumer
+ORD-1049,12/10/2025,France,Paris,Monitor,Electronics,16,284,Online,Consumer
+ORD-1259,10/05/2025,france ,Paris,Headphones,Accessories,8,52,Partner,Consumer
+ORD-1028,2025-01-13,Netherlands,Rotterdam,Mouse,Accessories,8,22,Partner,Business
+ORD-1306,2025-10-03,FR,Paris,Laptop,Electronics,4,851,Partner,Business
+ORD-1313,2025-09-21,Ireland,Dublin,Office Chair,Furniture,2,€211,Online,Consumer
+ORD-1110,2025-01-28,france ,Lyon,Mouse,Accessories,14,15,Store,Consumer
+ORD-1027,2025-07-30,Germany,Berlin,Office Chair,Furniture,,386,Partner,Business
+ORD-1175,17/04/2025,ES,Madrid,Monitor,Electronics,1,260,Partner,Business
+ORD-1245,2025-05-02,Spain,Barcelona,Office Chair,Furniture,999,€222,Online,Business
+ORD-1162,26/06/2025,Italy,Rome,Headphones,Accessories,2,176,Partner,Consumer
+ORD-1227,2025-12-27,Ireland,Dublin,Laptop,Electronics,3,890,Partner,
+ORD-1324,12/05/2025,Deutschland,Munich,Headphones,Accessories,14,189,Online,Business
+ORD-1354,2025-04-04,Italy,Rome,Keyboard,Accessories,3,42,Online,Consumer
+ORD-1160,2025-04-22,Germany,Munich,Keyboard,Accessories,18,44,Online,Business
+ORD-1180,30/05/2025,spain,Barcelona,Desk,Furniture,1,397,Store,Consumer
+ORD-1122,2025-02-28,Netherlands,Rotterdam,Office Chair,Furniture,2,221,Online,Business
+ORD-1262,14/01/2025,Spain,Barcelona,Office Chair,Furniture,2,€231,Partner,Consumer
+ORD-1294,28/05/2025,Italy,Rome,Monitor,Electronics,23,310,Partner,Business
+ORD-1347,12/01/2025,spain,Barcelona,Keyboard,Accessories,6,40,Online,Business
+ORD-1070,31/03/2025,Spain,Barcelona,Headphones,Accessories,6,96,Online,Consumer
+ORD-1117,2025-11-28,NL,Rotterdam,Mouse,Accessories,25,16,Online,Consumer
+ORD-1136,2025-09-14,france ,Paris,Headphones,Accessories,13,180,Online,Business
+ORD-1248,29/10/2025,DE,Berlin,Office Chair,Furniture,4,238,Online,Business
+ORD-1216,2025-12-26,Italy,Milan,Laptop,Electronics,2,853,Online,Business
+ORD-1144,2025-10-15,NL,Amsterdam,Monitor,Electronics,9,317,Partner,Consumer
+ORD-1340,2025-11-10,Spain,Barcelona,Monitor,Electronics,16,248,Store,Consumer
+ORD-1230,2025-03-04,The Netherlands,Amsterdam,Laptop,Electronics,3,€1081,Online,Consumer
+ORD-1085,2025-11-21,France,Paris,MONITOR,Electronics,20,€250,Partner,Consumer
+ORD-1155,25/08/2025,Netherlands,Rotterdam,Headphones,Accessories,18,64,Partner,
+ORD-1079,08/09/2025,Italy,Milan,Keyboard,Accessories,4,71,Partner,Consumer
+ORD-1214,2025-02-12,Italy,Rome,Keyboard,Accessories,13,74,Partner,Business
+ORD-1113,2025-03-15,Spain,Madrid,Office Chair,Furniture,2,281,Store,Consumer
+ORD-1120,2025-02-08,ireland,Cork,Mouse,Accessories,2,35,Partner,Consumer
+ORD-1044,25/02/2025,Spain,Madrid,Desk,Furniture,3,283,Partner,Business
+ORD-1043,2025-04-13,Italy,Milan,Desk,Furniture,2,215,Online,Business
+ORD-1242,2025-06-29,Netherlands,Amsterdam,Keyboard,Accessories,13,61,Partner,Consumer
+ORD-1247,2025-07-09,Italy,Rome,Monitor,Electronics,13,274,Online,Consumer
+ORD-1183,2025-12-22,The Netherlands,Amsterdam,Mouse ,Accessories,20,25,Online,Consumer
+ORD-1058,16/02/2025,The Netherlands,Rotterdam,Headphones,Accessories,1,114,Online,Business
+ORD-1206,2025-02-12,ireland,Dublin,Office Chair,Furniture,3,242,Store,Business
+ORD-1246,16/04/2025,Italy,Rome,monitor,Electronics,1,204,Online,Consumer
+ORD-1029,2025-04-02,Spain,Barcelona,Laptop,Electronics,3,879,Partner,Consumer
+ORD-1265,2025-08-26,ireland,Cork,Mouse,Accessories,10,33,Online,Consumer
+ORD-1008,10/09/2025,Netherlands,Rotterdam,Monitor ,Electronics,17,€215,Online,Business
+ORD-1280,2025-02-02,NL,Amsterdam,Keyboard,Accessories,2,58,Store,Consumer
+ORD-1076,2025-01-08,spain,Barcelona,laptop,Electronics,4,1052,Store,Business
+ORD-1342,04/08/2025,FR,Lyon,Desk,Furniture,2,204,Store,Business
+ORD-1215,2025-05-03,Netherlands,Amsterdam,Mouse,Accessories,24,28,Online,Business
+ORD-1243,2025-05-14,germany,Berlin,Mouse,Accessories,11,15,Online,Business
+ORD-1264,13/05/2025,ireland,Dublin,Keyboard,Accessories,24,38,Partner,Business
+ORD-1257,2025-10-10,NL,Rotterdam,Monitor,Electronics,19,€301,Store,
+ORD-1333,2025-12-22,ES,Barcelona,Headphones,Accessories,9,197,Store,Consumer
+ORD-1171,2025-01-04,Spain,Barcelona,Office Chair,Furniture,,274,Partner,Consumer
+ORD-1181,2025-05-18,Netherlands,Amsterdam,Monitor,Electronics,10,€248,Store,Business
+ORD-1207,2025-10-31,Germany,Berlin,Keyboard,Accessories,5,€34,Online,Consumer
+ORD-1126,07/02/2025,Spain,Madrid,Monitor,Electronics,21,261,Store,Consumer
+ORD-1224,25/12/2025,Germany,Berlin,Monitor,Electronics,14,313,Store,Consumer
+ORD-1326,2025-04-02,France,Lyon,Headphones,Accessories,16,192,Store,Consumer
+ORD-1089,21/10/2025,spain,Barcelona,Laptop,Electronics,3,€1045,Online,Consumer
+ORD-1309,17/10/2025,Spain,Barcelona,Office Chair,Furniture,2,299,Partner,Consumer
+ORD-1173,2025-11-29,Italy,Milan,Mouse,Accessories,21,17,Online,Business
+ORD-1048,2025-04-04,Netherlands,Rotterdam,LAPTOP,Electronics,3,976,Store,
+ORD-1176,2025-03-13,Netherlands,Rotterdam,Keyboard,Accessories,24,78,Partner,Business
+ORD-1352,09/08/2025,Netherlands,Rotterdam,MOUSE,Accessories,25,15,Store,Business
+ORD-1201,22/05/2025,Spain,Madrid,Monitor,Electronics,2,285,Partner,Business
+ORD-1297,2025-11-02,Italy,Milan,Laptop,Electronics,3,889,Online,Consumer
+ORD-1019,29/09/2025,Germany,Berlin,HEADPHONES,Accessories,17,172,Online,Business
+ORD-1134,10/03/2025,Ireland,Dublin,Desk,Furniture,4,255,Store,Consumer
+ORD-1202,2025-08-01,Netherlands,Amsterdam,Headphones,Accessories,21,118,Store,Consumer
+ORD-1022,10/11/2025,France,Lyon,Desk,Furniture,3,478,Partner,Business
+ORD-1226,2025-02-24,Germany,Berlin,Monitor,Electronics,5,207,Online,Consumer
+ORD-1004,2025-11-18,Germany,Munich,Laptop,Electronics,3,991,Partner,Consumer
+ORD-1164,2025-07-09,France,Lyon,Office Chair,Furniture,,€170,Online,Business
+ORD-1105,2025-09-18,Italy,Milan,office chair,Furniture,4,321,Store,Business
+ORD-1258,13/12/2025,Spain,Madrid,Desk,Furniture,2,313,Online,Consumer
+ORD-1167,2025-04-15,Germany,Hamburg,Keyboard,Accessories,,78,Store,Consumer
+ORD-1170,04/01/2025,Germany,Berlin,Desk,Furniture,,542,Store,Business
+ORD-1254,03/06/2025,Italy,Milan,Desk,Furniture,2,€316,Partner,Consumer
+ORD-1319,2025-05-13,Germany,Hamburg,Monitor ,Electronics,6,194,Online,Consumer
+ORD-1053,2025-09-09,The Netherlands,Amsterdam,Desk,Furniture,4,233,Online,Business
+ORD-1158,06/10/2025,Germany,Berlin,Mouse,Accessories,22,29,Store,Consumer
+ORD-1159,2025-11-11,Germany,Berlin,DESK,Furniture,4,538,Online,Business
+ORD-1012,16/05/2025,FR,Paris,Office Chair,Furniture,2,271,Partner,Consumer
+ORD-1303,2025-11-19,France,Lyon,Keyboard,Accessories,15,54,Store,Consumer
+ORD-1088,2025-01-27,Germany,Munich,Mouse ,Accessories,24,28,Store,Consumer
+ORD-1042,2025-08-04,Ireland,Cork,Desk,Furniture,3,394,Store,Business
+ORD-1218,2025-03-27,Ireland,Dublin,Keyboard,Accessories,19,84,Store,Business
+ORD-1208,22/02/2025,Netherlands,Amsterdam,Office Chair,Furniture,1,€356,Store,Consumer
+ORD-1234,2025-12-03,spain,Madrid,Monitor,Electronics,8,205,Online,Consumer
+ORD-1229,2025-12-18,France,Paris,Monitor,Electronics,,€282,Partner,Business
+ORD-1334,15/07/2025,Germany,Munich,Laptop,Electronics,1,916,Partner,
+ORD-1282,16/09/2025,Spain,Madrid,Laptop,Electronics,2,1014,Store,Consumer
+ORD-1286,26/12/2025,Ireland,Cork,Headphones,Accessories,12,183,Online,Business
+ORD-1149,2025-06-01,IT,Milan,Laptop,Electronics,3,€1038,Partner,Business
+ORD-1109,2025-12-31,IT,Rome,Desk,Furniture,1,390,Partner,Business
+ORD-1108,2025-08-25,Netherlands,Amsterdam,Mouse,Accessories,15,€33,Store,Consumer
+ORD-1301,2025-01-04,germany,Berlin,Monitor,Electronics,18,€317,Partner,Business
+ORD-1332,2025-10-22,Spain,Madrid,Keyboard,Accessories,13,89,Online,Consumer
+ORD-1299,2025-12-09,spain,Barcelona,Headphones,Accessories,4,52,Store,Consumer
+ORD-1063,2025-09-05,Netherlands,Rotterdam,HEADPHONES,Accessories,14,119,Store,Business
+ORD-1292,2025-08-05,Italy,Rome,Office Chair,Furniture,3,341,Online,Business
+ORD-1072,20/10/2025,Netherlands,Rotterdam,Laptop,Electronics,4,910,Store,Consumer
+ORD-1228,2025-07-27,Ireland,Cork,Desk,Furniture,1,€289,Store,Business
+ORD-1018,2025-08-05,Netherlands,Rotterdam,Desk,Furniture,3,432,Partner,Consumer
+ORD-1358,15/06/2025,Netherlands,Rotterdam,office chair,Furniture,3,396,Online,Business
+ORD-1298,2025-08-01,France,Paris,Desk,Furniture,2,458,Partner,Consumer
+ORD-1157,11/02/2025,Netherlands,Rotterdam,DESK,Furniture,4,€393,Partner,Business
+ORD-1100,2025-01-30,Germany,Munich,Keyboard,Accessories,2,58,Store,Consumer
+ORD-1174,22/01/2025,NL,Rotterdam,Headphones,Accessories,999,€74,Online,Business
+ORD-1065,2025-04-07,Ireland,Cork,Keyboard,Accessories,999,89,Partner,Business
+ORD-1121,05/07/2025, Germany,Berlin,Laptop,Electronics,3,910,Store,Business
+ORD-1127,2025-09-23,France,Lyon,Headphones,Accessories,4,64,Online,Consumer
+ORD-1223,2025-06-07,Ireland,Dublin,Desk,Furniture,999,536,Online,Business
+ORD-1320,29/03/2025,France,Lyon,Headphones,Accessories,16,170,Online,Consumer
+ORD-1200,2025-10-19,France,Paris,Desk,Furniture,1,305,Store,Consumer
+ORD-1288,2025-09-13,Netherlands,Rotterdam,Office Chair,Furniture,2,300,Online,Business
+ORD-1237,12/01/2025,IRL,Dublin,Desk,Furniture,1,365,Online,Business
+ORD-1074,14/08/2025,Germany,Hamburg,Office Chair ,Furniture,3,160,Online,Consumer
+ORD-1061,23/09/2025,Spain,Barcelona,Keyboard,Accessories,7,33,Store,Consumer
+ORD-1296,2025-09-21,France,Paris,Monitor,Electronics,24,224,Online,Consumer
+ORD-1250,14/04/2025,Germany,Munich,Laptop,Electronics,4,€1024,Partner,Business
+ORD-1034,2025-04-12,Deutschland,Berlin,Office Chair,Furniture,2,229,Online,Business
+ORD-1038,2025-06-13,Italy,Rome,Monitor,Electronics,11,€249,Partner,Business
+ORD-1138,2025-12-19,Ireland,Dublin,Keyboard,Accessories,10,67,Partner,Business
+ORD-1075,04/09/2025,Ireland,Cork,Desk,Furniture,3,284,Store,Consumer
+ORD-1336,01/05/2025,Italy,Milan,Keyboard,Accessories,7,77,Partner,Business
+ORD-1222,2025-04-11,France,Lyon,Mouse,Accessories,16,33,Partner,
+ORD-1163,29/12/2025,Netherlands,Amsterdam,Desk,Furniture,3,€315,Online,Consumer
+ORD-1295,15/08/2025,Germany,Hamburg,Mouse,Accessories,20,21,Online,Consumer
+ORD-1238,22/03/2025, Germany,Munich,MOUSE,Accessories,5,25,Partner,Consumer
+ORD-1101,30/11/2025,Italy,Milan,Keyboard,Accessories,19,88,Online,Consumer
+ORD-1013,2025-05-07,Ireland,Cork,Headphones,Accessories,,165,Online,Business
+ORD-1328,2025-03-16,France,Lyon,Office Chair,Furniture,1,151,Store,Consumer
+ORD-1204,2025-10-08,Netherlands,Rotterdam,Mouse,Accessories,11,€24,Partner,Business
+ORD-1331,2025-12-27,spain,Madrid,Headphones,Accessories,24,53,Online,Business
+ORD-1172,04/05/2025,France,Paris,Laptop,Electronics,2,984,Online,Consumer
+ORD-1039,04/08/2025,ES,Barcelona,Keyboard,Accessories,7,33,Store,Business
+ORD-1139,2025-11-19,Germany,Hamburg,Keyboard,Accessories,17,40,Partner,Consumer
+ORD-1082,2025-10-04,Spain,Madrid,Mouse,Accessories,5,€19,Store,Business
+ORD-1065,2025-04-07,Ireland,Cork,Keyboard,Accessories,999,89,Partner,Business
+ORD-1339,2025-06-11,France,Lyon,Laptop,Electronics,4,1028,Partner,Business
+ORD-1317,2025-11-26,Netherlands,Amsterdam,Monitor,Electronics,17,199,Store,Business
+ORD-1014,21/09/2025,Germany,Berlin,DESK,Furniture,1,369,Online,Consumer
+ORD-1161,2025-12-05,Italy,Rome,Monitor,Electronics,5,257,Partner,Business
+ORD-1003,2025-06-22,Ireland,Cork,Monitor,Electronics,25,€235,Online,Business
+ORD-1059,2025-09-09,Netherlands,Rotterdam,Monitor,Electronics,21,291,Online,Consumer
+ORD-1031,16/11/2025,Netherlands,Amsterdam,Office Chair,Furniture,3,385,Store,Business
+ORD-1359,16/06/2025,Italy,Milan,Laptop,Electronics,4,910,Online,Business
+ORD-1112,2025-05-02,Spain,Barcelona,Laptop,Electronics,3,€1048,Store,Business
+ORD-1090,2025-12-26,Italy,Rome,Laptop ,Electronics,3,€896,Store,Consumer
+ORD-1256,2025-01-26,FR,Paris,Monitor,Electronics,15,188,Store,Business
+ORD-1015,2025-07-01,NL,Amsterdam,Laptop,Electronics,4,€874,Store,Consumer
+ORD-1323,2025-09-04,Deutschland,Hamburg,Headphones,Accessories,8,159,Store,Consumer
+ORD-1277,2025-01-05,NL,Amsterdam,Laptop ,Electronics,1,1067,Online,Business
+ORD-1168,2025-06-18,Italy,Rome,Mouse,Accessories,7,19,Online,Consumer
+ORD-1190,2025-01-23,Italy,Rome,Mouse,Accessories,10,17,Partner,Business
+ORD-1351,2025-06-07,Netherlands,Amsterdam,Desk,Furniture,4,245,Store,
+ORD-1312,07/07/2025,Spain,Barcelona,Office Chair,Furniture,2,348,Store,Business
+ORD-1211,2025-12-04,Spain,Barcelona,Desk,Furniture,1,€553,Store,Business
+ORD-1221,2025-05-25,Germany,Munich,Laptop,Electronics,4,1074,Store,Consumer
+ORD-1148,26/09/2025,Ireland,Cork,Keyboard,Accessories,18,71,Store,Business
+ORD-1125,2025-03-08,Ireland,Cork,Keyboard,Accessories,18,81,Partner,Business
+ORD-1045,17/12/2025,Spain,Madrid,LAPTOP,Electronics,3,1028,Partner,Business
+ORD-1124,03/06/2025,Ireland,Cork,Office Chair,Furniture,3,166,Online,Business
+ORD-1244,2025-12-01,Spain,Barcelona,Office Chair,Furniture,4,157,Online,Consumer
+ORD-1020,11/02/2025,Spain,Madrid,Headphones,Accessories,20,60,Store,Consumer
+ORD-1056,2025-05-16,Ireland,Cork,Laptop,Electronics,2,1025,Partner,Business
+ORD-1146,27/05/2025,Netherlands,Amsterdam,Desk,Furniture,3,347,Partner,Business
+ORD-1286,26/12/2025,Ireland,Cork,Headphones,Accessories,12,183,Online,Business
+ORD-1193,2025-09-28,FR,Lyon,Laptop,Electronics,4,917,Partner,Consumer
+ORD-1024,23/01/2025, Germany,Berlin,office chair,Furniture,3,258,Online,
+ORD-1205,14/08/2025,Netherlands,Amsterdam,Laptop,Electronics,2,1087,Store,Business
+ORD-1220,2025-06-13,Ireland,Dublin,Keyboard,Accessories,999,88,Store,Business
+ORD-1060,2025-08-21,Ireland,Cork,Desk,Furniture,1,589,Online,
+ORD-1064,02/01/2025,Ireland,Cork,Mouse,Accessories,9,31,Store,Consumer
+ORD-1150,2025-01-04,france ,Paris,Keyboard,Accessories,8,€50,Store,Consumer
+ORD-1094,2025-01-04,France,Lyon,Mouse,Accessories,4,25,Store,Consumer
+ORD-1068,07/09/2025,Italy,Rome,Mouse,Accessories,23,35,Partner,Business
+ORD-1344,2025-03-04,spain,Barcelona,Mouse,Accessories,14,15,Store,Business
+ORD-1192,20/04/2025,Netherlands,Rotterdam,Keyboard,Accessories,23,30,Online,Consumer
+ORD-1263,01/10/2025,spain,Madrid,Mouse,Accessories,22,22,Partner,Consumer
+ORD-1118,2025-09-12,IT,Rome,Keyboard,Accessories,6,€51,Partner,Consumer
+ORD-1330,19/01/2025,Spain,Madrid,Headphones,Accessories,22,93,Store,Business
+ORD-1025,2025-07-09,Germany,Hamburg,Monitor,Electronics,2,319,Partner,
+ORD-1273,2025-03-20,Deutschland,Hamburg,MOUSE,Accessories,23,30,Online,Business
+ORD-1275,07/01/2025,FR,Lyon,Mouse,Accessories,1,22,Partner,Business
+ORD-1147,23/07/2025,france ,Lyon,Desk,Furniture,,290,Store,Business
+ORD-1143,2025-07-22,Ireland,Dublin,Headphones,Accessories,13,189,Store,Business
+ORD-1131,26/06/2025,France,Lyon,Desk,Furniture,3,567,Store,Business
+ORD-1142,02/06/2025,France,Lyon,Headphones,Accessories,8,126,Store,Business
+ORD-1071,2025-12-13,ireland,Dublin,desk,Furniture,3,438,Partner,Business
+ORD-1177,2025-11-21,Spain,Barcelona,Desk,Furniture,1,367,Store,Consumer
+ORD-1267,2025-06-20,Italy,Milan,Desk,Furniture,4,241,Partner,Business
+ORD-1006,2025-12-17,Netherlands,Rotterdam,Office Chair,Furniture,2,326,Store,Business
+ORD-1241,2025-08-17, Germany,Hamburg,Office Chair,Furniture,3,€313,Online,Consumer
+ORD-1360,2025-07-10,Italy,Rome,Office Chair,Furniture,2,302,Online,Business
+ORD-1311,08/02/2025,France,Paris,Mouse,Accessories,3,€35,Online,Business
+ORD-1077,09/11/2025,France,Lyon,Laptop,Electronics,3,€1008,Online,
+ORD-1002,2025-11-29,Spain,Madrid,Headphones,Accessories,,100,Partner,Consumer
+ORD-1078,2025-05-01,Germany,Munich,Keyboard,Accessories,4,37,Partner,Business
+ORD-1308,19/06/2025,Germany,Berlin,Office Chair,Furniture,4,298,Store,Business
+ORD-1133,2025-09-16,Ireland,Cork,laptop,Electronics,4,873,Store,Business
+ORD-1005,2025-07-06,Germany,Munich,Mouse,Accessories,21,29,Online,Consumer
+ORD-1153,2025-09-27,Italy,Milan,DESK,Furniture,1,326,Store,Consumer
+ORD-1073,2025-04-28,Italy,Milan,Headphones ,Accessories,10,177,Partner,Consumer
+ORD-1009,28/02/2025,Netherlands,Rotterdam,Headphones,Accessories,22,52,Partner,Consumer
+ORD-1341,18/12/2025,NL,Amsterdam,Headphones,Accessories,19,€83,Online,Business
+ORD-1335,2025-12-11,IRL,Dublin,Mouse,Accessories,13,17,Partner,Consumer
+ORD-1102,07/05/2025,Italy,Milan,Headphones,Accessories,2,94,Partner,Consumer
+ORD-1115,2025-10-25,Germany,Munich,Monitor,Electronics,25,206,Partner,Consumer
+ORD-1116,2025-02-02,Italy,Rome,Office Chair,Furniture,2,196,Partner,Consumer
+ORD-1093,2025-09-27,Netherlands,Amsterdam,Mouse,Accessories,,33,Partner,Consumer
+ORD-1066,2025-09-11,Netherlands,Rotterdam,Office Chair,Furniture,2,352,Online,Business
+ORD-1191,25/08/2025,Spain,Madrid,Mouse,Accessories,14,32,Online,Consumer
+ORD-1346,12/06/2025,DE,Berlin,mouse,Accessories,11,22,Partner,Consumer
+ORD-1197,03/10/2025,France,Lyon,Laptop,Electronics,2,920,Store,Business
+ORD-1097,2025-03-28,Italy,Rome,Monitor,Electronics,25,265,Online,Business
+ORD-1261,16/06/2025,NL,Amsterdam,Mouse,Accessories,21,23,Store,Consumer
+ORD-1140,30/07/2025,Netherlands,Amsterdam,Keyboard,Accessories,7,74,Partner,Consumer
+ORD-1315,27/12/2025,Germany,Berlin,Office Chair,Furniture,1,232,Partner,Consumer
+ORD-1062,2025-12-30,Germany,Berlin,Office Chair,Furniture,2,€305,Online,Consumer
+ORD-1274,12/09/2025,Spain,Madrid,Mouse,Accessories,4,18,Online,Business
+ORD-1345,26/08/2025,IT,Rome,Laptop,Electronics,3,947,Partner,Business
+ORD-1186,2025-10-26,The Netherlands,Amsterdam,Keyboard,Accessories,16,68,Store,Consumer
+ORD-1212,2025-09-13,france ,Lyon,Keyboard,Accessories,8,37,Partner,Business
+ORD-1343,25/03/2025,Spain,Madrid,Keyboard,Accessories,23,36,Online,Business
+ORD-1163,29/12/2025,Netherlands,Amsterdam,Desk,Furniture,3,€315,Online,Consumer
+ORD-1196,2025-10-15,Germany,Munich,Monitor,Electronics,13,229,Partner,Consumer
+ORD-1106,27/09/2025,ireland,Dublin,Headphones,Accessories,24,188,Online,Consumer
+ORD-1055,2025-05-03,France,Paris,Mouse,Accessories,6,€17,Online,Business
+ORD-1217,2025-01-16,Italy,Rome,Office Chair,Furniture,1,€376,Store,Consumer
+ORD-1084,2025-02-01,Italy,Rome,Keyboard,Accessories,1,71,Store,Consumer
+ORD-1253,20/12/2025,ES,Barcelona,Laptop,Electronics,3,951,Online,Business
+ORD-1081,2025-05-05,Spain,Madrid,Laptop,Electronics,3,1051,Online,Business
+ORD-1232,13/04/2025,Germany,Munich,Keyboard,Accessories,14,38,Partner,Business
+ORD-1091,2025-07-12,Germany,Berlin,Office Chair,Furniture,2,285,Store,Consumer
+ORD-1239,2025-12-19,France,Paris,Keyboard,Accessories,24,49,Store,Business
+ORD-1290,12/03/2025,Ireland,Cork,Keyboard,Accessories,5,81,Store,Consumer
+ORD-1154,01/03/2025,France,Lyon,Desk,Furniture,4,€466,Partner,Business
+ORD-1338,2025-07-23,IRL,Cork,Monitor,Electronics,,310,Online,Business
+ORD-1285,21/08/2025,Netherlands,Rotterdam,Mouse,Accessories,8,16,Store,
+ORD-1169,30/06/2025,Netherlands,Rotterdam,Keyboard,Accessories,24,40,Online,Business
+ORD-1087,17/02/2025,Netherlands,Amsterdam,Laptop,Electronics,1,1062,Store,Business
+ORD-1130,2025-09-05,Netherlands,Rotterdam,office chair,Furniture,3,394,Online,Consumer
+ORD-1103,2025-02-03,Ireland,Dublin,Desk ,Furniture,3,523,Store,Business
+ORD-1348,2025-09-26,Netherlands,Amsterdam,Laptop,Electronics,4,1047,Online,Business
+ORD-1047,31/10/2025,Spain,Barcelona,keyboard,Accessories,24,57,Store,Consumer
+ORD-1203,17/02/2025,Netherlands,Rotterdam,Mouse,Accessories,1,33,Partner,Consumer
+ORD-1086,2025-07-31,IT,Milan,Keyboard,Accessories,8,58,Store,Consumer
+ORD-1054,19/08/2025,ES,Madrid,Desk,Furniture,4,467,Store,Consumer
+ORD-1219,2025-07-06,Germany,Berlin,Monitor,Electronics,16,191,Store,Business
+ORD-1235,24/12/2025,France,Paris,Monitor,Electronics,24,261,Store,Business
+ORD-1360,2025-07-10,Italy,Rome,Office Chair,Furniture,2,302,Online,Business
+ORD-1302,2025-12-18,Italy,Rome,Office Chair,Furniture,1,359,Online,Business
+ORD-1281,2025-12-25,IT,Rome,Headphones,Accessories,23,183,Partner,Business
+ORD-1305,2025-06-01,FR,Paris,Monitor,Electronics,18,€280,Partner,Business
+ORD-1128,2025-11-17,Germany,Munich,Monitor,Electronics,5,250,Store,Business
+ORD-1300,2025-05-25,Germany,Munich,Mouse,Accessories,24,32,Online,Consumer
+ORD-1321,2025-03-09,NL,Amsterdam,Monitor,Electronics,13,276,Online,Business
+ORD-1198,14/08/2025,Ireland,Cork,Headphones,Accessories,25,60,Partner,Business
+ORD-1119,2025-06-17,france ,Lyon,mouse,Accessories,3,€18,Partner,Consumer
+ORD-1052,2025-03-06,Germany,Berlin,headphones,Accessories,23,124,Partner,Consumer
+ORD-1310,25/08/2025,Ireland,Cork,Monitor ,Electronics,16,264,Store,Consumer
+ORD-1266,28/01/2025,Italy,Rome,Headphones,Accessories,14,126,Online,Business
+ORD-1111,2025-12-23,France,Paris,Laptop,Electronics,4,€923,Online,Consumer
+ORD-1040,2025-08-12,The Netherlands,Amsterdam,Keyboard,Accessories,9,44,Store,Business
+ORD-1156,2025-08-30,ireland,Dublin,Headphones,Accessories,3,65,Online,Consumer
+ORD-1289,2025-02-23,Italy,Milan,Office Chair,Furniture,2,358,Store,Consumer
+ORD-1183,2025-12-22,The Netherlands,Amsterdam,Mouse ,Accessories,20,25,Online,Consumer
+ORD-1271,2025-07-26,Netherlands,Rotterdam,Desk,Furniture,2,296,Online,Business
+ORD-1137,2025-06-03,Spain,Barcelona,Monitor,Electronics,20,280,Partner,
+ORD-1030,2025-01-23,Deutschland,Munich,Headphones,Accessories,9,98,Partner,Consumer
+ORD-1189,2025-02-13,Germany,Munich,Laptop,Electronics,4,925,Online,Business
+ORD-1213,2025-01-09,Ireland,Dublin,Desk,Furniture,1,441,Partner,Business
+ORD-1185,21/12/2025,Italy,Milan,Keyboard,Accessories,10,81,Online,Consumer
+ORD-1032,13/12/2025,France,Paris,Keyboard,Accessories,,72,Partner,Business
+ORD-1349,2025-09-27,Ireland,Cork,Office Chair,Furniture,2,182,Online,Business
+ORD-1041,06/12/2025,Spain,Madrid,Keyboard,Accessories,999,67,Online,Business
+ORD-1252,2025-10-02,Deutschland,Hamburg,Desk,Furniture,,251,Store,Consumer
+ORD-1107,13/12/2025,FR,Lyon,Laptop,Electronics,3,955,Partner,Business
+ORD-1007,2025-11-26,Italy,Rome,Monitor,Electronics,13,307,Store,Business
+ORD-1037,2025-03-23,spain,Barcelona,DESK,Furniture,4,480,Partner,Consumer
+ORD-1114,2025-09-17,Ireland,Dublin,Headphones,Accessories,17,189,Partner,
+ORD-1337,11/11/2025,Germany,Berlin,Office Chair,Furniture,4,394,Online,Business
+ORD-1026,01/07/2025,Ireland,Dublin,Office Chair,Furniture,1,213,Partner,Consumer
+ORD-1132,03/08/2025, Germany,Berlin,Mouse,Accessories,20,27,Online,Business
+ORD-1270,02/06/2025,Spain,Barcelona,Monitor,Electronics,2,196,Store,Consumer
+ORD-1356,17/01/2025,Ireland,Cork,mouse,Accessories,23,29,Store,Business
+ORD-1322,17/02/2025,Spain,Madrid,Desk ,Furniture,1,472,Store,Business
+ORD-1293,2025-06-01,Ireland,Cork,Monitor,Electronics,23,195,Online,Business
+ORD-1304,2025-07-03,spain,Madrid,office chair,Furniture,1,367,Partner,
+ORD-1051,05/09/2025,IT,Milan,Monitor,Electronics,24,235,Store,Consumer
+ORD-1250,14/04/2025,Germany,Munich,Laptop,Electronics,4,€1024,Partner,Business
+ORD-1031,16/11/2025,Netherlands,Amsterdam,Office Chair,Furniture,3,385,Store,Business
+ORD-1055,2025-05-03,France,Paris,Mouse,Accessories,6,€17,Online,Business
+ORD-1104,2025-06-08,Germany,Hamburg,Office Chair,Furniture,3,186,Partner,Consumer
+ORD-1017,2025-02-17,Germany,Berlin,Office Chair,Furniture,1,288,Online,
+ORD-1092,11/02/2025,Germany,Berlin,Monitor,Electronics,22,192,Store,Consumer
+ORD-1067,2025-12-02,The Netherlands,Amsterdam,Office Chair,Furniture,4,€186,Online,Business
+ORD-1023,25/05/2025,Germany,Hamburg,Headphones,Accessories,9,89,Partner,Business
+ORD-1035,17/03/2025,France,Lyon,Keyboard,Accessories,8,55,Partner,Business
+ORD-1268,08/03/2025,France,Lyon,Desk,Furniture,1,€590,Partner,Consumer
+ORD-1050,2025-06-26,Ireland,Cork,Keyboard,Accessories,17,65,Store,Consumer
+ORD-1057,13/08/2025,france ,Lyon,Headphones,Accessories,10,€195,Online,
+ORD-1325,2025-08-07,Ireland,Cork,Mouse,Accessories,5,18,Partner,Consumer
+ORD-1210,2025-10-29,France,Paris,Laptop,Electronics,1,885,Partner,Consumer
+ORD-1350,30/10/2025,ireland,Cork,Monitor,Electronics,6,318,Partner,Consumer
+ORD-1145,2025-08-30,Germany,Berlin,Keyboard,Accessories,23,51,Online,Business
+ORD-1314,2025-02-02,ireland,Dublin,Monitor,Electronics,8,304,Store,Consumer
+ORD-1079,08/09/2025,Italy,Milan,Keyboard,Accessories,4,71,Partner,Consumer
+ORD-1283,10/02/2025,France,Lyon,Keyboard,Accessories,8,€82,Store,Consumer
+ORD-1255,2025-01-29,The Netherlands,Rotterdam,DESK,Furniture,3,€464,Partner,Business
+ORD-1269,10/01/2025,Ireland,Dublin,Mouse,Accessories,7,€31,Partner,Business
+ORD-1355,2025-02-22,France,Paris,Headphones,Accessories,6,55,Store,Consumer
+ORD-1199,02/03/2025,Netherlands,Rotterdam,Mouse,Accessories,15,17,Online,Business
+ORD-1276,2025-08-22,Italy,Milan,Mouse,Accessories,8,35,Store,Consumer
+ORD-1033,12/12/2025,spain,Barcelona,Keyboard,Accessories,15,58,Online,Consumer
+ORD-1165,05/06/2025,Spain,Madrid,Keyboard,Accessories,11,43,Online,Business
+ORD-1123,13/04/2025,Spain,Barcelona,Office Chair,Furniture,4,€384,Online,Business
+ORD-1329,2025-03-31,Netherlands,Rotterdam,Office Chair,Furniture,1,396,Partner,
+ORD-1187,2025-03-27,DE,Berlin,Office Chair,Furniture,3,320,Partner,Business
+ORD-1318,03/09/2025,Ireland,Dublin,Keyboard,Accessories,16,73,Online,Business
+ORD-1010,2025-06-02,ireland,Dublin,Headphones,Accessories,21,77,Partner,Business
+ORD-1095,12/08/2025,Deutschland,Munich,Desk,Furniture,1,579,Online,Consumer
+ORD-1195,2025-11-22,Spain,Barcelona,Keyboard,Accessories,16,41,Partner,Business
+ORD-1260,2025-10-27,The Netherlands,Rotterdam,Office Chair,Furniture,4,283,Online,Business
+ORD-1327,2025-12-25,Italy,Milan,Office Chair,Furniture,4,208,Online,Business
+ORD-1001,06/05/2025,italy ,Milan,laptop,Electronics,,€1039,Online,Business
+ORD-1233,2025-07-18,Netherlands,Rotterdam,Headphones,Accessories,999,178,Store,Business
+ORD-1188,2025-09-23,Germany,Munich,Monitor,Electronics,24,310,Partner,Business
+ORD-1357,2025-05-08,Ireland,Cork,Desk,Furniture,1,206,Store,Consumer
+ORD-1135,2025-10-09,Germany,Munich,Headphones,Accessories,25,165,Store,Business
+ORD-1152,2025-03-10,IRL,Cork,Headphones,Accessories,8,106,Store,Business
+ORD-1231,2025-05-24,France,Lyon,Monitor,Electronics,9,227,Store,Business
+ORD-1080,2025-02-01,Ireland,Dublin,Office Chair,Furniture,3,244,Store,Consumer
+ORD-1272,2025-05-11,Italy,Milan,Keyboard,Accessories,999,€86,Partner,Business
+ORD-1036,22/08/2025,NL,Amsterdam,Headphones,Accessories,4,113,Online,Consumer
+ORD-1083,02/02/2025,France,Lyon,HEADPHONES,Accessories,24,79,Store,Consumer
+ORD-1284,19/01/2025,italy ,Milan,Laptop,Electronics,4,953,Partner,Business
+ORD-1307,28/02/2025,FR,Paris,Monitor,Electronics,7,244,Online,Business
+ORD-1141,30/09/2025,NL,Rotterdam,Mouse,Accessories,15,20,Store,Consumer
+ORD-1240,24/04/2025,Spain,Madrid,Monitor,Electronics,20,261,Partner,Business
+ORD-1166,2025-10-10,Italy,Milan,Keyboard,Accessories,8,88,Store,Consumer
+ORD-1179,2025-03-09,Ireland,Cork,Mouse,Accessories,4,€23,Online,Business
+ORD-1279,03/04/2025,NL,Rotterdam,Desk,Furniture,4,491,Partner,Consumer
+ORD-1096,2025-08-24,Netherlands,Amsterdam,Mouse,Accessories,20,€20,Partner,Consumer
+ORD-1291,2025-12-30,france ,Lyon,Office Chair,Furniture,2,238,Partner,Business
+ORD-1098,12/04/2025,France,Paris,Laptop,Electronics,3,887,Online,Business
+ORD-1251,2025-01-07,Netherlands,Rotterdam,Desk,Furniture,4,341,Partner,Consumer
+ORD-1278,20/12/2025,Netherlands,Rotterdam,Keyboard ,Accessories,999,47,Store,Consumer
+ORD-1151,2025-08-27,Italy,Milan,Laptop,Electronics,1,1020,Store,Business
+ORD-1287,21/04/2025,France,Paris,Laptop,Electronics,4,1088,Store,Business
+ORD-1120,2025-02-08,ireland,Cork,Mouse,Accessories,2,35,Partner,Consumer
+ORD-1249,2025-01-18,France,Lyon,Mouse,Accessories,13,17,Partner,Business
+ORD-1021,2025-08-23,Ireland,Cork,Mouse,Accessories,1,17,Partner,Business
+ORD-1129,15/01/2025,ES,Barcelona,Desk,Furniture,1,488,Online,Business
+ORD-1069,16/08/2025,Germany,Hamburg,Office Chair,Furniture,1,373,Online,Consumer
+ORD-1184,2025-02-28,Ireland,Cork,Mouse,Accessories,12,27,Partner,Business
+ORD-1194,2025-03-10,Italy,Rome,Headphones,Accessories,22,71,Store,Business
+ORD-1353,15/05/2025,Italy,Rome,Desk,Furniture,2,393,Online,Consumer
+ORD-1011,2025-06-07,Netherlands,Amsterdam,Laptop ,Electronics,3,€1087,Online,Business
+ORD-1099,2025-11-18,Spain,Barcelona,Office Chair,Furniture,3,386,Store,Business
+ORD-1225,02/05/2025,DE,Munich,Office Chair,Furniture,2,396,Store,Consumer
+ORD-1178,2025-02-07,germany,Hamburg,Mouse,Accessories,23,€22,Online,
+ORD-1331,2025-12-27,spain,Madrid,Headphones,Accessories,24,53,Online,Business
